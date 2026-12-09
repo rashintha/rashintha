@@ -164,7 +164,7 @@ def banner(theme):
 <g class="fade" style="animation-delay:.55s"><text x="46" y="214" class="tags">I turn business goals into clear, scalable technology.</text></g>
 <g class="fade" style="animation-delay:.7s">
   <circle cx="52" cy="251" r="5" fill="{G3}"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
-  <text x="66" y="256" class="loc">Colombo, Sri Lanka · open to remote &amp; relocation</text>
+  <text x="66" y="256" class="loc">Colombo, Sri Lanka</text>
 </g>
 {"".join(term)}
 </svg>'''
@@ -211,7 +211,7 @@ EXPERIENCE = [
          tags=["Full-time"],
          text="IoT firmware with two generations of over-the-air updates, telemetry dashboards, Modbus "
               "integrations and a thermal-screening kiosk."),
-    dict(logo=None, role="B.Sc. (Electronics and IT)", org="University of Colombo",
+    dict(logo="uoc.png", role="B.Sc. (Electronics and IT)", org="University of Colombo",
          where="Faculty of Science", when="2015 – 2019", years="'15–'19", kind="study",
          tags=["Full-time study"], text="Electronics and information technology."),
     dict(logo="whileart.png", role="Software Engineer", org="WhileArt Technologies",

@@ -3,6 +3,8 @@
   <img src="assets/banner-light.svg" width="100%" alt="Rashintha Maduneth — Solution Architect and Technical Lead">
 </picture>
 
+<br>
+
 <p align="center">
   <a href="https://portfolio.rashintha.com"><img src="https://img.shields.io/badge/Portfolio-portfolio.rashintha.com-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/rashintha/"><img src="https://img.shields.io/badge/LinkedIn-rashintha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -23,7 +25,6 @@ type Engineer struct {
 	Builds           []string
 	Clouds           []string
 	Learning         []string
-	OpenTo           []string
 }
 
 var Rashintha = Engineer{
@@ -34,7 +35,6 @@ var Rashintha = Engineer{
 	Builds:     []string{"multi-tenant SaaS", "distributed systems", "legacy modernisation", "HIPAA-aligned platforms"},
 	Clouds:     []string{"GCP", "Azure", "AWS", "Huawei Cloud"},
 	Learning:   []string{"Cisco CCNA", "RAG & agentic AI"},
-	OpenTo:     []string{"remote roles", "relocation", "hard problems"},
 }
 ```
 
