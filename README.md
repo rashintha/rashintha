@@ -73,6 +73,10 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 <td width="130" align="center" valign="middle"><img src="assets/logos/egravity.png" width="120" alt="E Gravity Solutions"></td>
 <td valign="top"><b>Design Engineer</b><br>E Gravity Solutions &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 2019 – 2022 &nbsp;·&nbsp; 📍 Sri Lanka<br>Embedded firmware, IoT and R&D in monitoring and tracking systems: wildlife collars, FOTA, telematics.</td>
 </tr>
+<tr>
+<td width="130" align="center" valign="middle"><img src="assets/logos/whileart.png" width="120" alt="WhileArt Technologies"></td>
+<td valign="top"><b>Software Engineer</b><br>WhileArt Technologies &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 Jan 2014 – Jan 2015 &nbsp;·&nbsp; 📍 Sri Lanka<br>Developed web applications, responsive websites and point-of-sale systems, and managed the company's servers and network.</td>
+</tr>
 </table>
 
 🎓 **BSc (Electronics & IT)** — University of Colombo, 2019
