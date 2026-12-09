@@ -24,17 +24,31 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 - 🎓 Mentoring university students and running technical sessions for industry and internal teams.
 - 🌍 Open to remote international roles and relocation.
 
+### 🔭 Currently building
+
+> **[Nodex](https://github.com/SudoCod/nodex)** · *Dec 2026* · [SudoCod](https://github.com/SudoCod)
+>
+> A cross-platform network discovery app that learns every network you connect to and renders it as a live **3D world**. A single Go agent fingerprints networks, discovers and profiles devices (ARP, mDNS, UPnP, NetBIOS), traces routes upstream and streams changes to a **Three.js** dashboard — consent-first, with a passive mode and no admin rights needed.
+>
+> ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![CodeQL](https://img.shields.io/badge/CodeQL-2F4F4F?style=flat-square&logo=github&logoColor=white) ![Linux · macOS · Windows](https://img.shields.io/badge/Linux%20·%20macOS%20·%20Windows-555555?style=flat-square)
+
+> **[Open Insurance](https://github.com/SudoCod/open-insurance-api)** · *2026* · [SudoCod](https://github.com/SudoCod)
+>
+> An open-source corporate insurance platform: hybrid Go microservices (identity, core insurance logic, storage) behind a Kong gateway, with Temporal workflows and Kafka events — plus [Flutter](https://github.com/SudoCod/open-insurance-mobile), [Android](https://github.com/SudoCod/open-insurance-android) and [iOS](https://github.com/SudoCod/open-insurance-ios) clients.
+>
+> ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Temporal](https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white) ![Kong](https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+
 ### 💼 Experience
 
-| Role | Organization | Period |
-| --- | --- | --- |
-| **Solution Architect** | Upwork — remote, USA client | 2023 – Present |
-| **Senior Solution Architect** | Creative Software | 2025 – Present |
-| Solution Architect / Consultant | Maxim Impressions | 2024 – 2025 |
-| Software & Infrastructure Consultant Architect | PayMedia | 2024 |
-| Technical Lead | Creative Software | 2023 – 2024 |
-| Technical Lead | ChampSoft | 2022 – 2023 |
-| Design Engineer | E Gravity Solutions | 2019 – 2022 |
+| Role | Organization | Type | Period |
+| --- | --- | --- | --- |
+| **Solution Architect** | Upwork — remote, USA client | Full time · Freelance | 2023 – Present |
+| **Senior Solution Architect** | Creative Software | Part time | 2025 – Present |
+| Solution Architect / Consultant | Maxim Impressions | Part time | 2024 – 2025 |
+| Software & Infrastructure Consultant Architect | PayMedia | Part time | 2024 |
+| Technical Lead | Creative Software | Full time | 2023 – 2024 |
+| Technical Lead | ChampSoft | Full time | 2022 – 2023 |
+| Design Engineer | E Gravity Solutions | Full time | 2019 – 2022 |
 
 🎓 **BSc (Electronics & IT)** — University of Colombo, 2019
 
@@ -92,23 +106,61 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 - **Privacy Law and HIPAA** — University of Pennsylvania (2026)
 - **Build RAG Applications**, **Vector Databases for RAG**, **Fundamentals of Building AI Agents**, **Develop Generative AI Applications** — IBM (2026)
 
-### 🧰 Open-source projects
+### 🧰 Open source
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [nacha](https://github.com/rashintha/nacha) | NACHA ACH file generation library | Go |
-| [rab-grid](https://github.com/rashintha/rab-grid) | Simple grid component for Angular with Bootstrap 5 | TypeScript · Angular |
-| [enigma](https://github.com/rashintha/enigma) | A PHP and Vue based framework | PHP · Vue |
-| [pixy-avr](https://github.com/rashintha/pixy-avr) | AVR library for the PIXY camera (ATmega328P, USART/SPI) | C · AVR |
-| [AVR-RC-Car](https://github.com/rashintha/AVR-RC-Car) + [BluetoothRCCarController](https://github.com/rashintha/BluetoothRCCarController) | Bluetooth RC car firmware and its Android controller app | C · Java |
-| [Eagle-Libraries](https://github.com/rashintha/Eagle-Libraries) | Eagle libraries for electronic components | PCB Design |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>🏦 <a href="https://github.com/rashintha/nacha">nacha</a></h4>
+<p>Go library for generating <b>NACHA ACH</b> files: file, batch, entry and addenda records with field validation and automatic control totals and hashes. Built for a production insurance billing platform.</p>
+<img src="https://img.shields.io/github/languages/top/rashintha/nacha?style=flat-square&color=00ADD8" alt="Go">
+<img src="https://img.shields.io/github/license/rashintha/nacha?style=flat-square" alt="License">
+</td>
+<td width="50%" valign="top">
+<h4>🌐 <a href="https://github.com/SudoCod/nodex">SudoCod / nodex</a></h4>
+<p>Learns every network you connect to and shows its devices as a <b>live 3D world</b>. Cross-platform Go agent with a Three.js dashboard.</p>
+<img src="https://img.shields.io/github/languages/top/SudoCod/nodex?style=flat-square&color=00ADD8" alt="Go">
+<img src="https://img.shields.io/github/license/SudoCod/nodex?style=flat-square" alt="License">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>📝 <a href="https://github.com/rashintha/logger">logger</a></h4>
+<p>Lightweight Go logging library for APIs and services, writing to the <b>terminal and a log file</b> at once.</p>
+<img src="https://img.shields.io/github/languages/top/rashintha/logger?style=flat-square&color=00ADD8" alt="Go">
+<img src="https://img.shields.io/github/license/rashintha/logger?style=flat-square" alt="License">
+</td>
+<td width="50%" valign="top">
+<h4>🔐 <a href="https://github.com/rashintha/SFTP-User-Creator">SFTP User Creator</a></h4>
+<p>Go service that reads an <b>Excel sheet</b> and provisions <b>2FA-enabled SFTP users</b> (Google Authenticator), with an Ubuntu server setup guide.</p>
+<img src="https://img.shields.io/github/languages/top/rashintha/SFTP-User-Creator?style=flat-square&color=00ADD8" alt="Go">
+<img src="https://img.shields.io/github/license/rashintha/SFTP-User-Creator?style=flat-square" alt="License">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>🏷️ <a href="https://github.com/rashintha/markdown-badges">markdown-badges</a></h4>
+<p>A ready-to-copy collection of <b>shields.io badges</b> for READMEs and docs: just replace the text and paste.</p>
+<img src="https://img.shields.io/badge/markdown-shields.io-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown">
+<img src="https://img.shields.io/github/license/rashintha/markdown-badges?style=flat-square" alt="License">
+</td>
+<td width="50%" valign="top">
+<h4>🔎 More on GitHub</h4>
+<p>Browse <a href="https://github.com/rashintha?tab=repositories">all repositories</a> and the <a href="https://github.com/SudoCod">SudoCod</a> organization.</p>
+</td>
+</tr>
+</table>
 
-### 📊 GitHub stats
+<details>
+<summary><b>More from the workshop</b> — Go utilities, Angular components and early embedded work</summary>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rashintha&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rashintha&layout=compact&hide_border=true&langs_count=8" alt="Top languages">
-</p>
+<br>
+
+- **Go:** [env](https://github.com/rashintha/env) (read `.env` files) · [uniques](https://github.com/rashintha/uniques) (unique IDs in different standards) · [chatter](https://github.com/rashintha/chatter)
+- **Web:** [rab-grid](https://github.com/rashintha/rab-grid) (Angular grid with Bootstrap 5) · [enigma](https://github.com/rashintha/enigma) (PHP + Vue framework) · [nash](https://github.com/rashintha/nash) (email client)
+- **Embedded:** [pixy-avr](https://github.com/rashintha/pixy-avr) (PIXY camera for AVR) · [AVR-RC-Car](https://github.com/rashintha/AVR-RC-Car) + [BluetoothRCCarController](https://github.com/rashintha/BluetoothRCCarController) · [Eagle-Libraries](https://github.com/rashintha/Eagle-Libraries)
+
+</details>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rashintha&style=flat-square&color=0A66C2" alt="Profile views">
