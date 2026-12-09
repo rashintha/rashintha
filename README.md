@@ -42,35 +42,35 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 
 <table>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/yuga.png" width="52" height="52" alt="YUGA"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/yuga.png" width="120" alt="YUGA"></td>
 <td valign="top"><b>Development, Integration & Data Exchange Specialist</b><br>YUGA &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"> <img src="https://img.shields.io/badge/Present-F59E0B?style=flat-square" alt="Present"><br>📅 Aug 2026 – Present &nbsp;·&nbsp; 📍 Colombo · Remote</td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/upwork.png" width="52" height="52" alt="Upwork"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/upwork.png" width="120" alt="Upwork"></td>
 <td valign="top"><b>Solution Architect / Technical Lead</b><br>Upwork &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"> <img src="https://img.shields.io/badge/Freelance-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Freelance"><br>📅 Apr 2024 – Jun 2026 &nbsp;·&nbsp; 📍 Remote · USA client<br>Owned end-to-end solution architecture and technology direction for a multi-tenant, HIPAA-aligned corporate insurance SaaS platform (Go, Angular, GCP Kubernetes) and led a distributed team.</td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/creative-software.png" width="52" height="52" alt="Creative Software"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/creative-software.png" width="120" alt="Creative Software"></td>
 <td valign="top"><b>Solutions Architect (Consultant)</b><br>Creative Software &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"><br>📅 Nov 2024 – May 2026 &nbsp;·&nbsp; 📍 Colombo · Hybrid<br>On-demand advisory architect: enterprise solutions for customs systems integrating ASYCUDA and national platforms, and architecture guidance for engineering teams.</td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/maxim-impressions.png" width="52" height="52" alt="Maxim Impressions"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/maxim.png" width="120" alt="Maxim Impressions"></td>
 <td valign="top"><b>Solution Architect / Consultant</b><br>Maxim Impressions &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"><br>📅 2024 – 2025 &nbsp;·&nbsp; 📍 Sri Lanka<br>Highly available software and embedded solutions on Huawei Cloud with NestJS and Angular, including RFID-based tracking.</td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/paymedia.png" width="52" height="52" alt="PayMedia"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/paymedia.png" width="120" alt="PayMedia"></td>
 <td valign="top"><b>Software & Infrastructure Consultant Architect</b><br>PayMedia &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"><br>📅 2024 &nbsp;·&nbsp; 📍 Sri Lanka<br>Microservices architecture for banking and remittance systems; guided development teams on scalable, secure design.</td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/creative-software.png" width="52" height="52" alt="Creative Software"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/creative-software.png" width="120" alt="Creative Software"></td>
 <td valign="top"><b>Technical Lead</b><br>Creative Software &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 2023 – 2024 &nbsp;·&nbsp; 📍 Colombo<br>Led delivery of a Measurement-as-a-Service platform with international teams in Sweden.</td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/champsoft.png" width="52" height="52" alt="ChampSoft"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/champsoft.png" width="120" alt="ChampSoft"></td>
 <td valign="top"><b>Technical Lead</b><br>ChampSoft &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 2022 – 2023 &nbsp;·&nbsp; 📍 Sri Lanka<br>Delivered HIPAA-compliant insurance systems for global clients, including EDI 834 and NACHA integrations, plus web and mobile apps.</td>
 </tr>
 <tr>
-<td width="72" align="center" valign="top"><img src="assets/logos/egravity.png" width="52" height="52" alt="E Gravity Solutions"></td>
+<td width="130" align="center" valign="middle"><img src="assets/logos/egravity.png" width="120" alt="E Gravity Solutions"></td>
 <td valign="top"><b>Design Engineer</b><br>E Gravity Solutions &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 2019 – 2022 &nbsp;·&nbsp; 📍 Sri Lanka<br>Embedded firmware, IoT and R&D in monitoring and tracking systems: wildlife collars, FOTA, telematics.</td>
 </tr>
 </table>
