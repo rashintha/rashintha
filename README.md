@@ -47,39 +47,41 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 </tr>
 <tr>
 <td width="130" align="center" valign="middle"><img src="assets/logos/upwork.png" width="120" alt="Upwork"></td>
-<td valign="top"><b>Solution Architect / Technical Lead</b><br>Upwork &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"> <img src="https://img.shields.io/badge/Freelance-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Freelance"><br>📅 Apr 2024 – Jun 2026 &nbsp;·&nbsp; 📍 Remote · USA client<br>Owned end-to-end solution architecture and technology direction for a multi-tenant, HIPAA-aligned corporate insurance SaaS platform (Go, Angular, GCP Kubernetes) and led a distributed team.</td>
+<td valign="top"><b>Solution Architect</b><br>Upwork — USA client &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"> <img src="https://img.shields.io/badge/Upwork-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Freelance"><br>📅 Apr 2024 – Jun 2026 &nbsp;·&nbsp; 📍 Remote<br>Owned end-to-end architecture and technology direction for a multi-tenant corporate insurance SaaS built from scratch, working daily with the CEO, CTO and COO. Go + Angular microservices on GCP Kubernetes with gRPC, RabbitMQ, Redis and Istio; 100% automated tenant onboarding; RBAC/ABAC and SSO; billing, payroll-deduction, NACHA ACH and commission engines; incremental integration with legacy .NET and PHP platforms.</td>
 </tr>
 <tr>
 <td width="130" align="center" valign="middle"><img src="assets/logos/creative-software.png" width="120" alt="Creative Software"></td>
-<td valign="top"><b>Solutions Architect (Consultant)</b><br>Creative Software &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"><br>📅 Nov 2024 – May 2026 &nbsp;·&nbsp; 📍 Colombo · Hybrid<br>On-demand advisory architect: enterprise solutions for customs systems integrating ASYCUDA and national platforms, and architecture guidance for engineering teams.</td>
+<td valign="top"><b>Solutions Architect (Consultant)</b><br>Creative Software Group &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"> <img src="https://img.shields.io/badge/On--demand-6B7280?style=flat-square" alt="On-demand"><br>📅 Nov 2024 – May 2026 &nbsp;·&nbsp; 📍 Colombo · Hybrid<br>Solution architecture and advisory for government, customs, healthcare and enterprise platforms: architected the Customs Document Notification System (CDNS) and the eChannelling healthcare platform proposal (Strangler Fig cutover, cloud and on-premises options). Led the Software Engineering vertical of about 20 people.</td>
 </tr>
 <tr>
 <td width="130" align="center" valign="middle"><img src="assets/logos/maxim.png" width="120" alt="Maxim Impressions"></td>
-<td valign="top"><b>Solution Architect / Consultant</b><br>Maxim Impressions &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"><br>📅 2024 – 2025 &nbsp;·&nbsp; 📍 Sri Lanka<br>Highly available software and embedded solutions on Huawei Cloud with NestJS and Angular, including RFID-based tracking.</td>
+<td valign="top"><b>Technical Lead & Solution Architect (Consultant)</b><br>Maxim Impressions &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"> <img src="https://img.shields.io/badge/On--demand-6B7280?style=flat-square" alt="On-demand"><br>📅 Jan 2023 – Dec 2025 &nbsp;·&nbsp; 📍 Colombo<br>Target-state architectures across software, embedded systems and infrastructure; high-availability design on Huawei Cloud with MySQL InnoDB Cluster; Docker-based Bitbucket Pipelines; and an RFID conveyor tunnel control system (Python, Electron/Vue.js, Arduino).</td>
 </tr>
 <tr>
 <td width="130" align="center" valign="middle"><img src="assets/logos/paymedia.png" width="120" alt="PayMedia"></td>
-<td valign="top"><b>Software & Infrastructure Consultant Architect</b><br>PayMedia &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"><br>📅 2024 &nbsp;·&nbsp; 📍 Sri Lanka<br>Microservices architecture for banking and remittance systems; guided development teams on scalable, secure design.</td>
+<td valign="top"><b>Business Consultant (Fintech Solution Architecture)</b><br>PayMedia &nbsp;<img src="https://img.shields.io/badge/Part--time-2E7D32?style=flat-square" alt="Part-time"><br>📅 Jun 2024 – Sep 2024 &nbsp;·&nbsp; 📍 Colombo<br>Engaged by the Vice President to architect the microservices transformation of the DirectRemit, eKYC and Wallet platforms: .NET Core, gRPC, RabbitMQ, Redis, Flutter and Vue.js on Kubernetes with MySQL InnoDB Cluster and GitHub Actions CI/CD.</td>
 </tr>
 <tr>
 <td width="130" align="center" valign="middle"><img src="assets/logos/creative-software.png" width="120" alt="Creative Software"></td>
-<td valign="top"><b>Technical Lead</b><br>Creative Software &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 2023 – 2024 &nbsp;·&nbsp; 📍 Colombo<br>Led delivery of a Measurement-as-a-Service platform with international teams in Sweden.</td>
+<td valign="top"><b>Technical Lead</b><br>Creative Software Group &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 Jan 2023 – Apr 2024 &nbsp;·&nbsp; 📍 Colombo<br>Led the Sri Lankan team of an international group (~10 across Sweden, Norway and Sri Lanka) delivering a Measurement-as-a-Service platform: NestJS/MongoDB microservices with fine-grained authorisation, Azure DevOps, AKS and Logic Apps, and Angular architecture including a dataset-rich graph library.</td>
 </tr>
 <tr>
 <td width="130" align="center" valign="middle"><img src="assets/logos/champsoft.png" width="120" alt="ChampSoft"></td>
-<td valign="top"><b>Technical Lead</b><br>ChampSoft &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 2022 – 2023 &nbsp;·&nbsp; 📍 Sri Lanka<br>Delivered HIPAA-compliant insurance systems for global clients, including EDI 834 and NACHA integrations, plus web and mobile apps.</td>
+<td valign="top"><b>Tech Lead</b><br>ChampSoft &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 Jan 2022 – Jan 2023 &nbsp;·&nbsp; 📍 Colombo<br>Led Sri Lankan and Indian teams on US corporate insurance SaaS platforms (.NET and Joomla/PHP): vendor-agnostic NestJS/Prisma APIs over MySQL and SQL Server, invoicing and NACHA payments, a HIPAA-oriented hosting migration, Talend Hybrid with Azure AD SSO, and GitLab/Jenkins CI/CD with SonarQube. 🏆 <b>Cheers Award 2022</b> for outstanding service.</td>
 </tr>
 <tr>
 <td width="130" align="center" valign="middle"><img src="assets/logos/egravity.png" width="120" alt="E Gravity Solutions"></td>
-<td valign="top"><b>Design Engineer</b><br>E Gravity Solutions &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 2019 – 2022 &nbsp;·&nbsp; 📍 Sri Lanka<br>Embedded firmware, IoT and R&D in monitoring and tracking systems: wildlife collars, FOTA, telematics.</td>
+<td valign="top"><b>Assistant Design Engineer</b><br>E Gravity Solutions &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 Feb 2019 – Jan 2022 &nbsp;·&nbsp; 📍 Sri Lanka<br>Led firmware engineering for resource-constrained IoT devices, including two generations of firmware-over-the-air updates; built PHP REST APIs and Vue.js telemetry dashboards; integrated Modbus/RS485 hardware; and built an offline-first Electron thermal-screening kiosk.</td>
 </tr>
 <tr>
-<td width="130" align="center" valign="middle"><img src="assets/logos/whileart.png" width="120" alt="WhileArt Technologies"></td>
-<td valign="top"><b>Software Engineer</b><br>WhileArt Technologies &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 Jan 2014 – Jan 2015 &nbsp;·&nbsp; 📍 Sri Lanka<br>Developed web applications, responsive websites and point-of-sale systems, and managed the company's servers and network.</td>
+<td width="130" align="center" valign="middle"><h3>🎓</h3></td>
+<td valign="top"><b>B.Sc. (Electronics and IT)</b><br>University of Colombo, Faculty of Science &nbsp;<img src="https://img.shields.io/badge/Full--time%20study-7C3AED?style=flat-square" alt="Study"><br>📅 2015 – 2019 &nbsp;·&nbsp; 📍 Colombo</td>
+</tr>
+<tr>
+<td width="130" align="center" valign="middle"><img src="assets/logos/whileart.png" width="120" alt="WhileArt"></td>
+<td valign="top"><b>Software Engineer</b><br>WhileArt Technologies &nbsp;<img src="https://img.shields.io/badge/Full--time-0A66C2?style=flat-square" alt="Full-time"><br>📅 Jan 2014 – Jan 2015 &nbsp;·&nbsp; 📍 Sri Lanka<br>Developed full-stack web applications, responsive websites and point-of-sale systems, and managed the supporting servers and network infrastructure.</td>
 </tr>
 </table>
-
-🎓 **BSc (Electronics & IT)** — University of Colombo, 2019
 
 ### 🚀 Featured work
 
@@ -126,14 +128,15 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 
 ![Embedded C](https://img.shields.io/badge/Embedded%20C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![Qt](https://img.shields.io/badge/Qt5-41CD52?style=flat-square&logo=qt&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white) ![GPS · GSM · RFID · Modbus](https://img.shields.io/badge/GPS%20·%20GSM%20·%20RFID%20·%20Modbus-555555?style=flat-square)
 
-### 📜 Recent certifications
+### 📜 Certifications & learning
 
-- **The Complete Guide to Becoming a Software Architect** — Udemy (2026)
-- **Programming with Google Go Specialization** — UC Irvine (2026)
-- **Java Programming Specialization** — Edureka (2026)
-- **Google AI Professional Certificate** — Google (2026)
-- **Privacy Law and HIPAA** — University of Pennsylvania (2026)
-- **Build RAG Applications**, **Vector Databases for RAG**, **Fundamentals of Building AI Agents**, **Develop Generative AI Applications** — IBM (2026)
+- ![In progress](https://img.shields.io/badge/In%20progress-F59E0B?style=flat-square) **Cisco Certified Network Associate (CCNA)** — Cisco
+- ![In progress](https://img.shields.io/badge/In%20progress-F59E0B?style=flat-square) **IBM RAG and Agentic AI Professional Certificate** — IBM (four courses completed)
+- **Programming with Google Go Specialization** — UC Irvine (Aug 2026)
+- **Java Programming Specialization** — Edureka (Aug 2026)
+- **Privacy Law and HIPAA** — University of Pennsylvania (Jul 2026)
+- **Google AI Professional Specialization** — Google (May 2026)
+- **The Complete Guide to Becoming a Software Architect** — Udemy (May 2026)
 
 ### 🧰 Open source
 
