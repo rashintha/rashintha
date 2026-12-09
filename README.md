@@ -4,7 +4,7 @@
 <p align="center"><i>I turn business goals into clear, scalable technology — bridging stakeholders, systems, and delivery so solutions fit today and grow tomorrow.</i></p>
 
 <p align="center">
-  <a href="https://cv.rashintha.com"><img src="https://img.shields.io/badge/Portfolio-cv.rashintha.com-2E7D32?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio.rashintha.com"><img src="https://img.shields.io/badge/Portfolio-portfolio.rashintha.com-2E7D32?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/rashintha/"><img src="https://img.shields.io/badge/LinkedIn-rashintha-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://rashintha.com"><img src="https://img.shields.io/badge/Website-rashintha.com-555555?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://x.com/rashintha"><img src="https://img.shields.io/badge/X-@rashintha-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
@@ -28,7 +28,7 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 
 | Role | Organization | Period |
 | --- | --- | --- |
-| **Solution Architect** | Linked Exchange LLC (USA) | 2023 – Present |
+| **Solution Architect** | Upwork — remote, USA client | 2023 – Present |
 | **Senior Solution Architect** | Creative Software | 2025 – Present |
 | Solution Architect / Consultant | Maxim Impressions | 2024 – 2025 |
 | Software & Infrastructure Consultant Architect | PayMedia | 2024 |
@@ -47,7 +47,7 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 - **Maxim Impressions** — Highly available systems on Huawei Cloud with NestJS, RabbitMQ, Redis, Angular and Flutter, plus an RFID carton-verification tunnel.
 - **Embedded & IoT** — Wild elephant collar tracking (GPS/GSM/RF), dual-bank firmware-over-the-air, fleet telematics, industrial power analyzers over Modbus, a ventilator prototype and thermal-imaging COVID-19 screening.
 
-👉 Full case studies at **[cv.rashintha.com](https://cv.rashintha.com)**.
+👉 Full case studies at **[portfolio.rashintha.com](https://portfolio.rashintha.com)**.
 
 ### 🛠️ Tech stack
 
@@ -116,4 +116,4 @@ Results-driven **Solution Architect and Technical Lead** with **8+ years** of ex
 
 ---
 
-<p align="center"><i>Happy to talk architecture, cloud, insurance SaaS and embedded systems — reach out on <a href="https://www.linkedin.com/in/rashintha/">LinkedIn</a> or via <a href="https://cv.rashintha.com">cv.rashintha.com</a>.</i></p>
+<p align="center"><i>Happy to talk architecture, cloud, insurance SaaS and embedded systems — reach out on <a href="https://www.linkedin.com/in/rashintha/">LinkedIn</a> or via <a href="https://portfolio.rashintha.com">portfolio.rashintha.com</a>.</i></p>
